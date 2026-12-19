@@ -1,0 +1,213 @@
+# Index
+
+Catalog of the wiki. Read this before a query. Four sections, in this order. Entries inside each section are alphabetized by title.
+
+## Sources
+
+- [[accenture-technology-vision-2025]] — 25th Technology Vision, dated January 7, 2025; executive and consumer surveys. Status: KEEP.
+- [[bain-technology-report-2026]] — Technology Report 2026; press release and article dated September 29, 2026. Status: KEEP.
+- [[bcg-build-for-the-future-2025]] — Build for the Future 2025, September 2025, n = 1,250. Status: KEEP.
+- [[bcg-henderson-beyond-tomorrow-2026]] — Four 2050 scenarios, 20 April 2026, Henderson Institute press release. Status: KEEP.
+- [[bea-2026-annual-update]] — September 30, 2026: 2025 real GDP revised from 2.1 percent to 2.3 percent; the average of GDP and GDI from 2.2 percent to 2.6 percent. Status: KEEP.
+- [[bea-gdp-2025-advance-estimate]] — February 20, 2026 advance estimate: 2025 real GDP increased 2.2 percent. Status: SUPERSEDED on the annual percent.
+- [[bea-gdp-2025-advance-table-5]] — February 20, 2026: 2025 real GDP is 2.2 percent from the preceding year and 2.2 percent from fourth quarter to fourth quarter. Status: KEEP. The annual percent is superseded.
+- [[bea-gdp-2025-q2-third-estimate]] — September 25, 2025: Table 6 prints 2.1 percent for 2025 Q2 real GDP from the quarter one year ago. Status: KEEP.
+- [[bea-gdp-2025-q3-initial-estimate]] — December 23, 2025: Table 6 still prints 2.1 percent for 2025 Q2 and 2.3 percent for 2025 Q3. Status: KEEP.
+- [[bea-gdp-2025-q3-updated-estimate]] — January 22, 2026: the third estimate scheduled for December 19, 2025 was replaced; Table 6 still prints 2.1 for 2025 Q2. Status: KEEP.
+- [[bea-gdp-2025-second-estimate]] — March 13, 2026 second estimate: 2025 real GDP increased 2.1 percent. Status: SUPERSEDED on the annual percent.
+- [[bea-gdp-2025-second-table-5]] — March 13, 2026: 2025 real GDP is 2.1 percent from the preceding year and 2.0 percent from fourth quarter to fourth quarter. Status: KEEP. The annual percent is superseded.
+- [[bea-gdp-2025-third-estimate]] — April 9, 2026 third estimate: real GDP rose 2.1 percent in 2025; superseded. Status: SUPERSEDED on the annual percent.
+- [[bea-gdp-2026-q2-second-estimate]] — August 26, 2026: second-quarter real GDP increased at a 1.5 percent annual rate. Status: KEEP.
+- [[bea-gdp-2026-q2-third-estimate]] — September 30, 2026: second-quarter real GDP revised up to a 2.2 percent annual rate. Status: KEEP. The page banner says the national data have been superseded; the October 29 table still prints 2.2.
+- [[bea-gdp-2026-q3-advance]] — October 29, 2026 advance estimate: third-quarter real GDP increased at a 3.4 percent annual rate. Status: KEEP. The November 25 second estimate revises the quarter to 4.3 percent.
+- [[bea-gdp-2026-q3-second-estimate]] — November 25, 2026 second estimate: third-quarter real GDP increased at a 4.3 percent annual rate, revised up 0.9 point. Status: KEEP.
+- [[bea-nipa-tables-2026-04-09]] — April 9, 2026: 2025 real GDP is 2.1 percent; the average of GDP and GDI is 2.3 percent. Status: KEEP. The annual GDP percent is superseded.
+- [[bea-nipa-tables-2026-04-30]] — April 30, 2026: the 2025 average of GDP and GDI is still 2.3 percent. Status: KEEP. The annual average is superseded.
+- [[bea-nipa-tables-2026-05-28]] — May 28, 2026: the 2025 average of GDP and GDI is 2.2 percent; real GDP remains 2.1 percent. Status: KEEP. The annual GDP percent is superseded.
+- [[bea-nipa-tables-2026-06-25]] — June 25, 2026: the 2025 average remains 2.2 percent; first-quarter real GDP is 2.1 percent SAAR. Status: KEEP. The annual GDP percent is superseded.
+- [[bea-nipa-tables-2026-07-30]] — July 30, 2026: the 2025 average remains 2.2 percent; 2026 Q2 year-ago final sales are 2.6 percent. Status: KEEP. The annual GDP percent is superseded.
+- [[bea-nipa-tables-2026-08-26]] — August 26, 2026: 2026 Q2 year-ago real GDP is 2.1 percent; the 2025 average of GDP and GDI is 2.2 percent. Status: KEEP. Superseded as the current year-ago rate.
+- [[bea-nipa-tables-2026-09-30]] — September 30, 2026: 2026 Q2 year-ago real GDP is 2.2 percent; 2025 Q4 is 2.0 percent. Status: KEEP.
+- [[bea-nipa-tables-2026-10-29]] — October 29, 2026 tables: 2025 Q4 year-ago real GDP is 2.0 percent; 2026 Q3 is 2.1 percent. Status: KEEP.
+- [[bea-nipa-tables-2026-11-25]] — November 25, 2026 tables: 2025 annual real GDP stays 2.3 percent. The 2001 annual cell is the integer 1. The 2002 annual cell is 1.7 percent. The 2016 annual cell is 1.8 percent. The 2016 Q3 cell is 2.9 percent. The 2017 annual cell is 2.5 percent. The 2018 annual cell is the integer 3. The 2017 Q4 year-ago cell is the integer 3. The 2018 Q4 year-ago cell is 2.1 percent. The 2012Q1 cell is 3.4 percent. The 2011Q2 cell is 2.7 percent. The 2012Q2 cell is 1.8 percent. The 2001Q4 year-ago cell is 0.2 percent. The 2009Q4 year-ago cell is 0.1 percent. Status: KEEP.
+- [[bea-nipa-tables-section2-2026-11-25]] — November 25, 2026 Section 2: October saving rate 4.1 percent; September was 3.6 percent. Status: KEEP.
+- [[bea-outdoor-recreation-2024]] — March 5, 2026: 2024 outdoor recreation was 2.4 percent of GDP; superseded. Status: SUPERSEDED.
+- [[bea-outdoor-recreation-2025]] — November 18, 2026: outdoor real GDP rose 1.9 percent in 2025; overall economy 2.3 percent. Status: KEEP.
+- [[bea-personal-income-2026-10]] — November 25, 2026: personal saving rate 4.1 percent; real DPI 0.5 percent in October. Status: KEEP.
+- [[deloitte-global-economic-outlook-2026]] — 19 December 2025: real GDP was 2.1 percent higher in the second quarter than a year earlier; 2025 baseline 2 percent. Status: KEEP.
+- [[deloitte-tariffs-spotlight-april-2025]] — 11 April 2025 page cites the Q1 2025 forecast as March 26, 2025. Status: KEEP.
+- [[deloitte-tech-trends-2026]] — 17th Tech Trends, page dated 10 December 2025. Status: KEEP.
+- [[deloitte-us-economic-forecast-q1-2025]] — Baseline real GDP growth of 2.6 percent in 2025, one of three scenarios. Status: KEEP.
+- [[deloitte-us-economic-forecast-q1-2026]] — 27 March 2026 baseline: real GDP growth of 2.2 percent in 2026. Status: KEEP.
+- [[deloitte-us-economic-forecast-q2-2025]] — 25 June 2025 baseline: real GDP growth of 1.4 percent in 2025. Status: KEEP.
+- [[deloitte-us-economic-forecast-q2-2026]] — 1 July 2026 baseline: real GDP growth of 2.0 percent in 2026. Status: KEEP.
+- [[deloitte-us-economic-forecast-q3-2025]] — 30 September 2025 baseline: real GDP growth of 1.8 percent in 2025. Status: KEEP.
+- [[deloitte-us-economic-forecast-q3-2026]] — 29 September 2026: second-quarter real GDP up 2.1 percent from a year earlier; 2026 baseline 2.2 percent. Status: KEEP.
+- [[deloitte-us-economic-forecast-q4-2025]] — 19 December 2025 baseline: anticipated real GDP growth of 2 percent in 2025. Status: KEEP.
+- [[esomar-global-research-software-2024]] — 16 September 2024 catalogue: 2023 insights industry grew 8 percent to US$142 billion. Status: KEEP.
+- [[esomar-global-research-software-2026]] — 12 October 2026 catalogue, 76 pages; no growth percent printed. Status: KEEP.
+- [[esomar-global-top-insights-2026]] — ESOMAR top-companies PDF: preliminary 2025 turnover and panel-quality sentence. Status: KEEP.
+- [[esomar-gmr-2020-catalogue]] — 15 September 2020 catalogue: 2020 outlook named, no growth percent printed. Status: KEEP.
+- [[esomar-gmr-2021-catalogue]] — 20 September 2021 catalogue: expectations for 2021 named, no growth percent printed. Status: KEEP.
+- [[esomar-gmr-2022-catalogue]] — 19 September 2022 catalogue: 2022 growth expected at 5 percent. Status: KEEP.
+- [[esomar-gmr-2023-catalogue]] — 11 September 2023 catalogue: 2023 growth expected at 4 percent. Status: KEEP.
+- [[esomar-gmr-2024-catalogue]] — 10 September 2024 catalogue: 2023 insights industry grew 8 percent to US$142 billion. Status: KEEP.
+- [[esomar-gmr-2026-catalogue]] — 12 October 2026 catalogue, 200 pages; no 2025 turnover printed. Status: KEEP.
+- [[esomar-grbn-online-sample-quality]] — Guideline page on online sample quality; full text not on the page. Status: KEEP.
+- [[ey-daco-five-themes-2025]] — No printed day: convergence toward 2.1 percent, and growth around 1.7 percent in 2026. Status: KEEP. Not the December 2024 EY forecast.
+- [[ey-elections-economy-2024-11]] — 15 November 2024: real GDP growth easing toward 2.0 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2024-q3-first-estimate]] — October 30, 2024: real GDP growth easing to 1.9 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2024-q3-second-estimate]] — November 27, 2024: real GDP growth easing to 2.0 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2024-q4-first-estimate]] — January 30, 2025: the economy growing 2.2 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q1-third-estimate]] — June 26, 2025: real GDP growth decelerates to 0.8 percent year over year by year-end. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q2-first-estimate]] — July 30, 2025: real GDP growth of 1.5 percent in 2025, and 0.9 percent year over year by the fourth quarter. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q2-second-estimate]] — August 28, 2025: real GDP growth of 1.5 percent in 2025, and 0.8 percent year over year in the fourth quarter. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q2-third-estimate]] — September 25, 2025: real GDP growth of 1.7 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q3-first-estimate]] — December 23, 2025: growth moderating from 2.0 percent in 2025. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q3-second-estimate]] — No printed day: average GDP growth of 2.3 percent for 2025, and a 3.2 percent fourth-quarter advance. Status: KEEP. Unscored.
+- [[ey-gdp-2025-q4-first-estimate]] — February 20, 2026: full-year real GDP rose 2.2 percent, a tick above the December 2024 forecast. Status: KEEP. The December number is not on the page.
+- [[ey-gdp-2026-q2-first-estimate]] — Header July 20, 2026; file created August 25, 2026. Q2 real GDP 1.5 percent annualized; 2026 forecast raised to 2.1 percent. Status: KEEP. Unscored.
+- [[ey-gdp-2026-q3-second-estimate]] — 25 November 2026: Q3 real GDP revised to 4.3 percent annualized; 2026 forecast 2.5 percent. Status: KEEP. Unscored. The lead's 2.6 percent is final sales of domestic product.
+- [[ey-parthenon-ceo-outlook-2026]] — CEO survey of 1,200 CEOs, August–September 2026. Status: KEEP.
+- [[ey-us-executive-briefing-2026-01]] — January 29, 2026: 2025 real GDP marked 2025F at 2.3 percent; 2026 forecast raised to 2.6 percent. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-03]] — March 24, 2026: prints 2.2 percent and 2.1 percent for 2025, and 2.0 percent for 2026. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-06]] — June 23, 2026: GDP-growth callout for 2025 is 2.1 percent; 2026 forecast is 1.8 percent. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-07]] — July 24, 2026: GDP-growth callout for 2025 is 2.1 percent; 2026 forecast raised to 2.0 percent. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-09]] — September 24, 2026: GDP-growth callout for 2025 is 2.1 percent; consumer spending in 2025 is 2.6 percent. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-10]] — October 23, 2026: GDP-growth callout for 2025 is 2.3 percent; 2026 forecast is 2.3 percent. Status: KEEP. Unscored.
+- [[ey-us-executive-briefing-2026-11]] — November 20, 2026: GDP-growth callout for 2025 is 2.3 percent; 2026 forecast is 2.4 percent. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-06]] — June 21, 2024: average GDP growth of 1.7 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-07]] — July 29, 2024: real GDP growth of 1.7 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-08]] — August 26, 2024: real GDP growth easing to 1.7 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-09]] — September 24, 2024: real GDP growth easing to 1.8 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-10]] — October 23, 2024: real GDP growth easing to 1.9 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-11]] — November 20, 2024: real GDP growth easing to 2.0 percent in 2025. Status: KEEP. Unscored.
+- [[ey-us-outlook-2024-12]] — December 13, 2024: real GDP growth of 2.1 percent in 2025. Status: KEEP. Unscored. This is the December 2024 forecast.
+- [[ey-us-outlook-2025-02]] — February 26, 2025: the economy expanding 2.3 percent in 2025. Status: KEEP. Unscored. The footer still says December 2024.
+- [[ey-us-outlook-2025-06]] — June 20, 2025: real GDP growth of 1.5 percent in 2025, and 0.8 percent year over year by the fourth quarter. Status: KEEP. Unscored.
+- [[ey-us-outlook-2025-07]] — July 21, 2025: real GDP growth of 1.5 percent in 2025 and 1.4 percent in 2026. Status: KEEP. Unscored.
+- [[ey-us-outlook-2025-09]] — September 22, 2025: real GDP growth of 1.7 percent in 2025, and 1.2 percent year over year in the fourth quarter. Status: KEEP. Unscored.
+- [[ey-us-outlook-2025-11]] — November 21, 2025: US GDP growth of around 2.0 percent in 2025. Status: KEEP. Unscored.
+- [[forrester-predictions-2027-press]] — Technology and security predictions press release, 21 October 2026. Status: KEEP.
+- [[gartner-ai-spending-forecast-2025]] — September 17, 2025 forecast: 2025 AI spending of 1,478,634 million dollars. Status: KEEP.
+- [[gartner-ai-spending-forecast-2026-01-15]] — January 15, 2026 table: 2025 AI spending of 1,757,152 million dollars. Status: KEEP.
+- [[gartner-ai-spending-forecast-2026-05-19]] — May 19, 2026 table: 2025 AI spending of 1,764,947 million dollars. Status: KEEP.
+- [[gartner-ai-spending-forecast-2026-09-16]] — September 16, 2026 table: 2025 AI spending of 1,786,671 million dollars. Status: KEEP.
+- [[gartner-ai-spending-forecast-2026-11-12]] — November 12, 2026 table: 2027 AI spending of 4,050 billion dollars; no 2025 column. Status: KEEP.
+- [[gartner-hype-cycle-emerging-technologies-2026]] — 2026 Hype Cycle abstract, published 23 July 2026; profiles not opened. Status: KEEP.
+- [[gartner-independence-and-objectivity]] — Analyst stock and board limits, and the statement that Gartner does not sell technology. Status: KEEP.
+- [[gartner-ombuds-faqs]] — Ombuds FAQ linked as the guiding principles: no implementation, and client studies stay out of subscription research. Status: KEEP.
+- [[icc-esomar-code-2025]] — ICC/ESOMAR Code updated July 2025; synthetic data and conflict articles. Status: KEEP.
+- [[kpmg-2026-global-ceo-outlook]] — 12th Global CEO Outlook, 1,400 CEOs, 11 August–21 September 2026. Status: KEEP.
+- [[kpmg-economic-compass-2025-01]] — Cover January 10, 2025; file created January 12. 2025 chain-weight GDP is 2.2 percent, with no (A). Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-02]] — February 10, 2025: 2025 chain-weight GDP is 2.1 percent, with no (A). Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-03]] — March 10, 2025: 2025 chain-weight GDP is 1.7 percent, with no (A). Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-04]] — April 9, 2025: 2025 chain-weight GDP is 0.5 percent. The baseline is a mild recession. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-05]] — May 13, 2025 baseline table: 2025 chain-weight GDP is 1.0 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-06]] — June 10, 2025: 2025 chain-weight GDP is 1.2 percent, with no (A). Chart 1 names both conventions. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-07]] — July 21, 2025: annual growth expected at 1.4 percent; second-quarter pace 2.4 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-08]] — August 7, 2025: 2025 chain-weight GDP is 1.5 percent, with no (A). Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-09]] — September 10, 2025: 2025 chain-weight GDP is 1.8 percent, with no (A). Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-10]] — October 8, 2025: 2025 chain-weight GDP is 2.0 percent, with no (A); third quarter is an estimated 3.3 percent annualized. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-11]] — November 4, 2025: 2025 chain-weight GDP is 2.1 percent; the 2026 prose is 2.6 percent and the table is 2.7. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2025-12]] — December 11, 2025: 2025 estimate is 2.1 percent; 2026 is a 2.8 percent annual pace. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-01]] — January 12, 2026: 2025 chain-weight GDP is 2.3 percent, with no (A); third quarter (A) is 4.3 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-02]] — February 13, 2026: 2025 chain-weight GDP is 2.3 percent, with no (A); the third-quarter prose is 4.4 percent and the (A) cell is 4.3. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-04]] — April 8, 2026: 2025 chain-weight GDP is 2.1 percent, with no (A). The base case is 1.7 percent fourth quarter to fourth quarter in 2026. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-05]] — May 8, 2026: 2025 chain-weight GDP is 2.1 percent, with no (A); the 2026 column is 1.9 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-06]] — June 10, 2026: 2.2 percent in 2026 on a fourth-quarter-to-fourth-quarter basis; the 2025 (A) cell is 2.1 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-07]] — Cover July 8, 2026; file created July 28. 2025 (A) is 2.1 percent. The 2026:2 cell is 1.2 percent. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-08]] — August 11, 2026: 2025(A) is 2.1 percent; second quarter is 1.5 percent annualized; third quarter is a 2.2 percent pace. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-09]] — September 10, 2026: 2025 (A) chain-weight GDP is 2.1 percent; third quarter is a 3.1 percent pace. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-10]] — October 5, 2026: 2025 (A) is still 2.1 percent; the dollar footnote is $24.5 trillion. Status: KEEP. Unscored.
+- [[kpmg-economic-compass-2026-11]] — November 10, 2026: table prints 2.3 for 2025 (A); the prose says a 2 percent rise in 2025. Status: KEEP. Unscored.
+- [[kpmg-pce-october-2026]] — November 25, 2026 note: saving rate 4.1 percent, from 3.6 percent; third-quarter GDP restated at 4.3 percent. Status: KEEP.
+- [[kpmg-structural-change-watchlist-2025]] — July 2025 watchlist: no real-GDP percent and no forecast table. Status: KEEP.
+- [[mckinsey-generative-ai-economic-potential-2023]] — June 14, 2023 report; $2.6–$4.4 trillion use-case range. Status: KEEP.
+- [[mckinsey-state-of-ai-2026]] — State of AI survey, 1,719 respondents, May 4–June 8, 2026. Status: KEEP.
+- [[mckinsey-technology-trends-outlook-2026]] — Sixth Technology Trends Outlook, September 2026. Status: KEEP.
+- [[pwc-29th-global-ceo-survey]] — 29th Global CEO Survey, 4,454 CEOs, 30 September–10 November 2025. Status: KEEP.
+- [[pwc-hospitality-directions-2011-11]] — November 2011 landing page: RevPAR growth is 7.8 percent in 2011 and 6.5 percent in 2012. The page prints no GDP percent. The PDF was not opened. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2012-01]] — January 2012 issue: Q4/Q4 real GDP is 1.6 percent in 2011 and 2.3 percent in 2012. The annual-average row is 1.8 percent and 2.3 percent. The filename says q4-2011. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2012-08]] — August 2012 issue: Q4/Q4 real GDP is 1.8 percent in 2012 and 3.0 percent in 2013. The annual-average row is 2.2 percent and 2.4 percent. The filename says q2-2012. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-01]] — January 2014 outlook tables: annual-average real GDP is 3.0 percent in 2014. Q4/Q4 is 3.1 percent. The 2014 Q1 cell is 2.2 percent. The filename has no month. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-01-outlook]] — January 2014 outlook: Q4/Q4 real GDP is 3.1 percent in 2014. The cover names that basis. There is no 2015 column. The filename has no month. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-05]] — May 2014 outlook tables: annual-average real GDP is 2.7 percent in 2014 and 3.3 percent in 2015. Q4/Q4 is 2.6 and 3.3. The 2014 Q1 cell is 0.1 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-05-outlook]] — May 2014 outlook: Q4/Q4 real GDP is 2.6 percent in 2014 and 3.3 percent in 2015. The cover names that basis. The first-quarter sentence is 0.1 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-08]] — August 2014 outlook tables: annual-average real GDP is 1.5 percent in 2014 and 3.2 percent in 2015. Q4/Q4 is 2.0 and 3.1. The 2014 Q2 cell is 4.0 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-08-outlook]] — August 2014 outlook: Q4/Q4 real GDP is 2.0 percent in 2014 and 3.1 percent in 2015. The cover names that basis. The second-quarter sentence is approximately 4.0 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-11]] — November 2014 outlook tables: annual-average real GDP is 2.2 percent in 2014 and 2.9 percent in 2015. Q4/Q4 is 2.2 and 2.8. The 2014 Q2 cell is 4.6 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2014-11-outlook]] — November 2014 outlook: Q4/Q4 real GDP is 2.2 percent in 2014 and 2.8 percent in 2015. The prose says two-tenths higher than August and three-tenths lower. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2015-01]] — January 2015 outlook tables: annual-average real GDP is 2.5 percent in 2014 and 3.3 percent in 2015. Q4/Q4 is 2.7 and 3.0. The 2014 Q1 cell is -2.1 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2015-01-outlook]] — January 2015 outlook: Q4/Q4 real GDP is 2.7 percent in 2014 and 3.0 percent in 2015. The prose says 2.7 percent for the year and an average pace of 4.3 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2015-05]] — May 2015 outlook tables: annual-average real GDP is 2.4 percent in 2014, 2.8 percent in 2015, and 3.0 percent in 2016. Q4/Q4 is 2.4, 2.8, and 2.5. The 2015 Q1 cell is 1.2 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2015-05-outlook]] — May 2015 outlook: Q4/Q4 real GDP is 2.8 percent in 2015 and 2.5 percent in 2016. The first-quarter sentence says 1.2 percent and approximately 140 percentage points. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2015-11]] — November 2015 outlook: Q4/Q4 real GDP is 2.2 percent in 2015 and 2.5 percent in 2016. The prose says an annualized pace of approximately 2.2 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2016-01]] — January 2016 outlook tables: annual-average real GDP is 2.4 percent in 2015 and 2.1 percent in 2016. Q4/Q4 is 1.7 and 2.4. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2016-01-outlook]] — January 2016 outlook: Q4/Q4 real GDP is 1.7 percent in 2015 and 2.4 percent in 2016. The prose says an annualized pace of approximately 2.4 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2016-05]] — May 2016 outlook: Q4/Q4 real GDP is 1.9 percent in 2016 and 2.3 percent in 2017. The slow-start sentence is approximately 0.5 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2016-11]] — November 2016 outlook: Q4/Q4 real GDP is 1.8 percent in 2016 and 1.8 percent in 2017. The third-quarter sentence is 2.9 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2017-05]] — May 2017 outlook: Q4/Q4 real GDP is 2.4 percent in 2017 and 2.9 percent in 2018. The filename says drections. The first-quarter sentence is 0.7 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2018-05]] — May 2018 outlook: Q4/Q4 real GDP is 2.7 percent in 2018 and 2.7 percent in 2019. The filename says june-2018. The 2018 prose says 3 percent or higher. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2018-11]] — November 2018 outlook: Q4/Q4 real GDP is 3.1 percent in 2018 and 2.5 percent in 2019. The cover's 2.0 percent is supply growth. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2019-01]] — January 2019 outlook: Q4/Q4 real GDP is 3.1 percent in 2018 and 2.1 percent in 2019. The fourth-quarter sentence is 2.8 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2019-11]] — November 2019 outlook: Q4/Q4 real GDP is 2.1 percent in 2019 and 2.1 percent in 2020. The cover's 2.0 percent is supply growth. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2020-01]] — January 2020 outlook: Q4/Q4 real GDP is 2.3 percent in 2019 and 2.2 percent in 2020. The cover's 2.2 percent is supply growth. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2020-05]] — May 2020 Table 1: 2020 real GDP is -7.3 percent annual average and -8.5 percent fourth quarter over fourth quarter. Table 2 prints -4.8 percent annualized for 2020 Q1. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2020-05-outlook]] — May 2020 outlook: GDP is expected to decline 8.5 percent in 2020 on a fourth-quarter-over-fourth-quarter basis. The Q4/Q4 row ends at -8.5 percent and 7.8 percent. The caption prints May 27, 2020. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2020-11-outlook]] — November 2020 outlook: Q4/Q4 real GDP is -2.6 percent in 2020 and 1.9 percent in 2021. The prose says a contraction of 3.6 percent for the year. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2021-05]] — May 2021 Table 1: 2021 real GDP is 6.2 percent annual average and 6.6 percent fourth quarter over fourth quarter. Table 2 prints 5.3 percent annualized for 2021 Q1. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2021-05-outlook]] — May 2021 outlook: an annualized increase of 6.2 percent this year and 4.3 percent in 2022. The Q4/Q4 row ends at 6.6 percent and 2.7 percent. The caption prints May 24, 2020. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2021-11]] — November 2021 Table 1: 2021 real GDP is 5.4 percent annual average and 4.9 percent fourth quarter over fourth quarter. Table 2 prints 1.4 percent annualized for 2021 Q3. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2021-11-outlook]] — November 2021 outlook: an annualized increase of 5.4 percent this year and 4.3 percent next. The Q4/Q4 row ends at 4.9 percent and 4.0 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2022-05]] — May 2022 Table 1: 2022 real GDP is 2.4 percent annual average and 1.3 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2022-05-outlook]] — May 2022 outlook: Q4/Q4 real GDP is 1.3 percent in 2022 and 2.4 percent in 2023. The prose says an annualized increase of 2.4 percent both this year and next. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2022-11]] — November 2022 Table 1: 2022 real GDP is 1.8 percent annual average and 0.0 percent fourth quarter over fourth quarter. The 2023 annual-average cell is -0.2 percent. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2022-11-outlook]] — November 2022 outlook: Q4/Q4 real GDP is 0.0 percent in 2022 and 0.0 percent in 2023. No annual-average GDP percent is printed. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2023-05]] — May 2023 Table 1: 2023 real GDP is 1.2 percent annual average and 0.5 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2023-05-outlook]] — May 2023 outlook: the Q4/Q4 row ends at 0.5 percent for 2023 and 1.3 percent for 2024. No annual-average GDP percent is printed. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2023-11-outlook]] — November 2023 outlook: Q4/Q4 real GDP is 2.8 percent in 2023 and 1.0 percent in 2024. No 2025 GDP cell is printed. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2024-05]] — May 2024 Table 1: 2025 real GDP is 1.6 percent annual average and 1.6 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2024-05-outlook]] — May 2024 outlook: the Q4/Q4 row ends at 1.6 percent. No annual-average GDP percent is printed. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2024-11]] — November 2024 Table 1: 2025 real GDP is 2.1 percent annual average and 1.9 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2024-11-outlook]] — November 2024 outlook: GDP growth projected at an annual average of 2.7 percent in 2024 and 2.1 percent in 2025. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2025-05]] — May 2025 Table 1: 2025 real GDP is 1.3 percent annual average and 0.7 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2025-05-outlook]] — May 2025 outlook: GDP in 2025 is expected to grow 0.7 percent, compared with 2.5 percent in 2024, fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2025-12]] — December 2025 Table 1: 2025 real GDP is 2.0 percent annual average and 1.8 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2026-05]] — May 2026 Table 1: 2025 real GDP is 2.1 percent annual average and 2.0 percent fourth quarter over fourth quarter. Table 2 prints 0.7 percent annualized for 2025Q4. Status: KEEP. Unscored.
+- [[pwc-hospitality-directions-2026-11]] — November 2026 Table 1: 2025 real GDP is 2.3 percent annual average and 2.0 percent fourth quarter over fourth quarter. Status: KEEP. Unscored.
+- [[pwc-lodging-forecast-release-2011-05-24]] — May 24, 2011 release: real GDP is expected to increase 3.2 percent in 2011. The sentence does not name a basis. The table has no GDP row. Status: KEEP. Unscored.
+- [[pwc-lodging-forecast-release-2012-06-04]] — June 4, 2012 release: real GDP is expected to increase 2.5 percent in 2012 and 3.1 percent in 2013 on a fourth-quarter-over-fourth-quarter basis. The table has no GDP row. Status: KEEP. Unscored.
+- [[pwc-lodging-forecast-release-2012-08-28]] — August 28, 2012 release: real GDP is expected to increase 1.8 percent in 2012 and 3.0 percent in 2013 on a fourth-quarter-over-fourth-quarter basis. The table has no GDP row. Status: KEEP. Unscored.
+- [[research-world-gmr-2025-excerpt]] — November 4, 2025 excerpt of Global Market Research 2025: 2024 sector sizes. Status: KEEP.
+
+## Concepts
+
+- [[comparison-method]] — Repeatable procedure: find, extract, gate, compare, track forecasts. Status: procedure, not a KEEP.
+- [[flagship-report]] — Filing rule for a named recurring publisher series. Status: procedure, not a KEEP.
+- [[survey-sentiment]] — Separates respondent reports from measured series. Status: procedure, not a KEEP.
+
+## Entities
+
+- [[accenture]] — Publisher of Technology Vision. Status: KEEP on the linked source pages.
+- [[bain]] — Publisher of the annual Technology Report. Status: KEEP on the linked source pages.
+- [[bcg-henderson-institute]] — Think tank named on the Beyond Tomorrow press release. Status: KEEP on the linked source pages.
+- [[boston-consulting-group]] — Publisher of Build for the Future 2025 and of the Henderson Institute report. Status: KEEP on the linked source pages.
+- [[bureau-of-economic-analysis]] — Publisher of the GDP releases. 2025 real GDP is 2.3 percent. The 2001 annual cell is the integer 1. The 2002 annual cell is 1.7 percent. The 2012Q1 seasonally adjusted annual rate is 3.4 percent. The 2016 annual cell is 1.8 percent. The 2016 Q3 seasonally adjusted annual rate is 2.9 percent. The 2017 annual cell is 2.5 percent. The 2018 annual cell is the integer 3. The 2017 Q4 year-ago cell is the integer 3. The 2018 Q4 year-ago cell is 2.1 percent. The November 25, 2026 second estimate prints 4.3 percent for 2026 Q3. Status: KEEP on the linked source pages.
+- [[deloitte]] — Publisher of Tech Trends. Status: KEEP on the linked source pages.
+- [[esomar]] — Membership body on the ICC/ESOMAR Code. Status: KEEP on the linked source pages.
+- [[ey]] — Publisher of the EY-Parthenon CEO Outlook, the US GDP notes, and the July 24, 2026 briefing. The 25 November 2026 note prints 2.5 percent for 2026. Status: KEEP on the linked source pages.
+- [[forrester]] — Publisher of the Predictions series. Status: KEEP on the linked source pages.
+- [[gartner]] — Publisher of the Hype Cycle, the AI-spending releases, and the Ombuds FAQ. Status: KEEP on the linked source pages.
+- [[kpmg]] — Publisher of the Global CEO Outlook and the Economic Compass. October 8, 2025 prints 2.0 for 2025 with no (A). The November 25, 2026 note prints a 4.1 percent saving rate. Status: KEEP on the linked source pages.
+- [[mckinsey]] — Publisher of the State of AI survey, the Technology Trends Outlook, and the 2023 generative-AI report. Status: KEEP on the linked source pages.
+- [[pwc]] — Publisher of the Global CEO Survey and Hospitality Directions US. The May 24, 2011 release says a 3.2 percent increase in real GDP in 2011 and does not name a basis. The November 2011 landing page prints RevPAR growth of 7.8 percent and 6.5 percent and prints no GDP percent. The January 2012 issue prints 2.3 percent for 2012 on both GDP rows. The August 2012 issue prints 1.8 percent Q4/Q4 real GDP for 2012 and 2.2 percent on the annual-average row. The August 28, 2012 release prints 1.8 percent in 2012 and 3.0 percent in 2013 on a fourth-quarter-over-fourth-quarter basis. The January 2014 outlook assumes 3.1 percent GDP growth in 2014 on a Q4/Q4 basis. The outlook tables print 3.0 percent on the annual-average row for 2014. The May 2014 outlook assumes 2.6 percent GDP growth in 2014 and 3.3 percent in 2015 on a Q4/Q4 basis. The January 2015 outlook prints 2.7 percent Q4/Q4 real GDP for 2014 and 3.0 percent for 2015. The May 2015 outlook prints 2.8 percent Q4/Q4 real GDP for 2015 and 2.5 percent for 2016. The May 2016 outlook prints 1.9 percent Q4/Q4 real GDP for 2016 and 2.3 percent for 2017. The November 2016 outlook prints 1.8 percent Q4/Q4 real GDP for 2016 and for 2017. The May 2017 outlook prints 2.4 percent Q4/Q4 real GDP for 2017 and 2.9 percent for 2018. The May 2018 outlook prints 2.7 percent Q4/Q4 real GDP for 2018 and for 2019. The November 2018 outlook prints 3.1 percent Q4/Q4 real GDP for 2018 and 2.5 percent for 2019. The January 2019 outlook prints 3.1 percent Q4/Q4 real GDP for 2018 and 2.1 percent for 2019. The November 2019 outlook prints 2.1 percent Q4/Q4 real GDP for 2019 and for 2020. The January 2020 outlook prints 2.2 percent Q4/Q4 real GDP for 2020. The May 2020 tables print -7.3 percent annual-average real GDP for 2020 and -8.5 percent fourth quarter over fourth quarter. The November 2020 outlook prints -2.6 percent Q4/Q4 real GDP for 2020 and 1.9 percent for 2021. The May 2021 tables print 6.2 percent annual-average real GDP for 2021 and 6.6 percent fourth quarter over fourth quarter. The November 2021 tables print 5.4 percent annual-average real GDP for 2021 and 4.9 percent fourth quarter over fourth quarter. Status: KEEP on the linked source pages.
+
+## Syntheses
+
+- [[claim-gates]] — Ledger: KEEP 245, CONTESTED 1, DROP 154. Status: KEEP.
+- [[flagship-inventory]] — Catalog of opened editions and stated methods. Status: KEEP.
+- [[forecast-track-record]] — 2025 real GDP is 2.3 percent from the preceding year. The November 25, 2026 tables print the integer 1 for 2001. The January 2012 hospitality issue prints 2.3 percent for 2012 on both GDP rows. The August 2012 hospitality issue prints 1.8 percent Q4/Q4 for 2012 and 2.2 percent on the annual-average row. The August 28, 2012 release prints 1.8 percent and 3.0 percent on a fourth-quarter-over-fourth-quarter basis. The January 2014 hospitality outlook prints 3.1 percent Q4/Q4 for 2014. The May 2014 hospitality outlook prints 2.6 percent Q4/Q4 for 2014. None of the opened rates is scored. The May 24, 2011 release says 3.2 percent in 2011 and does not name a basis. The November 2011 landing page prints no GDP percent. Status: KEEP.
+- [[question-gates]] — Gate for each of the eight brief questions. Status: KEEP.
+- [[sponsorship-disclosures]] — Printed disclosures and recorded absences. Status: KEEP.
+- [[trend-convergence]] — Shared theme of weak reported financial return; rates are not pooled. Status: KEEP.

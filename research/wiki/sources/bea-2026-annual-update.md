@@ -1,0 +1,15 @@
+# BEA 2026 annual update of the national economic accounts
+
+Wiki status: KEEP. This article replaces the annual 2025 real-GDP percent in [[bea-gdp-2025-third-estimate]]. See K33 in [[claim-gates]].
+
+URL: <https://apps.bea.gov/scb/issues/2026/09-september/0926-nea-annual-update.htm>
+
+By Lisa Mataloni, September 30, 2026. The article says BEA released the annual update of the National Economic Accounts on September 30, 2026. The update period was the first quarter of 2021 through the first quarter of 2026.
+
+Section "Updates to Annual NIPA Measures, 2021–2025": "For 2025, the change in real GDP was revised up by 0.2 percentage point, from 2.1 percent to 2.3 percent." The same paragraph says the revision mainly reflects nonresidential structures and state and local government spending, partly offset by imports.
+
+The same section, re-read on November 19, 2026, prints the other annual revisions in that update. "For 2024, the change in real GDP was revised up by 0.2 percentage point, from 2.8 percent to 3.0 percent." For 2021, from 6.2 percent to 6.3 percent. For 2022, from 2.5 percent to 2.4 percent. For 2023, "unrevised at 2.9 percent." Over 2020 to 2025, "the average annual rate of change in real GDP was 3.4 percent, revised up 0.1 percentage point from the previous estimate." The 2.8 percent is the previously published 2024 rate. It is the figure the February 20, 2026 advance printed for 2024, and the figure [[bea-outdoor-recreation-2024]] printed on March 5, 2026 as the overall-economy comparison. The current 2024 rate on this page is 3.0 percent. See K63.
+
+Table 2, "Revisions to Real GDP and GDI, 2021–2025," columns "Percent change from preceding period" under GDP: for 2025, previously published 2.1, revised 2.3, revision 0.2. The same 2025 row, re-read on 20 November 2026: GDI previously published 2.4, revised 2.8, revision 0.4. Average of GDP and GDI previously published 2.2, revised 2.6, revision 0.4. The previously published average matches the August 26 cell in [[bea-nipa-tables-2026-08-26]]. The same 2.2 is already on [[bea-nipa-tables-2026-05-28]], [[bea-nipa-tables-2026-06-25]], and [[bea-nipa-tables-2026-07-30]]. [[bea-nipa-tables-2026-04-30]] still prints 2.3, as does [[bea-nipa-tables-2026-04-09]]. Table 2 does not name which vintage it calls previously published.
+
+The previously published 2.1 percent is the annual figure in the March 13, 2026 second estimate and the April 9, 2026 third estimate. It is not the February 20, 2026 advance figure of 2.2 percent. The September 30 news release for the second quarter of 2026, <https://www.bea.gov/news/2026/gdp-third-estimate-industries-corporate-profits-state-gdp-and-state-personal-income-2nd>, says the annual update revised GDP, but it does not itself print the revised annual percent for 2025. Its "First Quarter 2026" table shows a previous quarterly estimate of 2.1 percent and a revised estimate of 2.5 percent, labeled "Percent change (SAAR) from preceding quarter." That 2.1 is not the annual 2025 rate. Treating them as the same number is D17.
