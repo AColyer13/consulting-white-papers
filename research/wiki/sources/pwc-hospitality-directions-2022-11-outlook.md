@@ -1,0 +1,29 @@
+# PwC Hospitality Directions US, November 2022 outlook
+
+Wiki status: KEEP for the sentences below. Neither 0.0 percent cell is scored. See K167, K168, D108, D109, and D110 in [[claim-gates]].
+
+The live publisher URLs returned 403 on 30 November 2026. The Internet Archive CDX service returned its offline page, so no archive capture was opened. The file that opened is the Hotel News Resource copy: <https://www.hotelnewsresource.com/pdf22/pwc-hospitality-directions-november-2022.pdf>
+
+Publisher URLs that returned 403, none of which was read: `https://www.pwc.com/us/en/industries/consumer-markets/assets/pwc-hospitality-directions-us-november-2022.pdf`, `https://www.pwc.com/us/en/industries/consumer-markets/assets/pwc-hospitality-directions-november-2022.pdf`, and `https://www.pwc.com/us/en/industries/consumer-markets/assets/pwc-hospitality-directions-nov-2022.pdf`.
+
+The PDF title is "Hospitality Directions US: November 2022". The cover prints "Hospitality Directions US", "Our updated lodging outlook", and "November 2022". The creation date is `D:20221118124819-05'00'`. The modification date is `D:20221118125803-05'00'`. The file is 5 pages. It is not in `raw/`. The publisher bytes were not compared with this copy.
+
+Page 1 prints no real-GDP percent. It expects annual occupancy this year of 62.8 percent, "slightly less than in our May 2022 outlook." Average daily room rates are expected to increase 19.3 percent, and RevPAR 30.3 percent, approximately 108 percent of pre-pandemic levels. The 2023 callouts are occupancy 63.6 percent, ADR up 4.5 percent, and RevPAR up 5.8 percent, approximately 115 percent of pre-pandemic levels. Those three tenths match the 2022 and 2023 lodging cells on page 3. The page names the May 2022 outlook and prints no May GDP percent.
+
+Page 2 says the Hospitality Directions outlook tables are available online and prints no URL. Three candidate outlook-tables URLs returned 403. No tables PDF was opened. A rate from that file is D110.
+
+Page 3: "IHS Markit estimates that GDP increased at an annual rate of 2.6% in the third quarter, but is expected to decline 0.4%, 2.0% and 0.4% over the next three consecutive quarters." "With GDP declining in 2023, IHS Markit expects the unemployment rate to increase from an average of 3.7% in 2022 to 4.9% in 2023, reaching 5.7% by late 2023." "Since our last publication in May, the PCE price index forecast for 2022 increased from 5.6% to 6.3%, and the forecast for 2023 increased from 2.6% to 3.4%." The same page says October hotel-sector unemployment increased to 6.9 percent from 6.7 percent in September, and the US rate increased to 3.7 from 3.5 percent in September. The source line for that passage is "IHS Markit (forecast released November 2022); Bureau of Labor Statistics (November 4, 2022); PwC". The Fed policy-rate range on the page is 4.75 percent to 5.00 percent by the end of Q1 2023.
+
+Page 3, "Table 1: US outlook (November 23, 2022)". The GDP row is labeled "GDP, % change Q4/Q4". The cells, 2013 through 2023, are 2.5, 2.6, 1.9, 2.0, 2.8, 2.3, 2.6, -1.5, 5.7, 0.0, 0.0. Under 2022 and 2023 those cells are 0.0 and 0.0. The inflation row beside it is 1.4, 1.5, 0.2, 1.0, 1.8, 2.1, 1.5, 1.2, 3.9, 6.3, 3.4. Source: "STR; Bureau of Economic Analysis; IHS-Markit (forecast released November 2022); Dodge Data & Analytics; PwC". This source line does not name the Bureau of Labor Statistics. The 2014 through 2021 cells match the Q4/Q4 row of [[pwc-hospitality-directions-2023-05]]. On that later file the 2022 cell is 0.9 and the 2023 cell is 0.5.
+
+The 2022 occupancy, ADR change, and RevPAR change on the same table are 62.8, 19.3, and 30.3. The 2023 cells are 63.6, 4.5, and 5.8. Table 2's US total repeats those percent changes. The chain-scale block is not a GDP row.
+
+Page 5 definitions: "Abbreviated terms include average daily rate (“ADR”), revenue per available rooms (“RevPAR”), and real gross domestic product (“GDP”). Growth rates are percentage change in annual averages." This page does not add an exception for GDP. The page 3 row label says Q4/Q4. Using the page 5 sentence to move the 0.0 percent onto an annual-average basis is D109.
+
+The 6.3 percent and 3.4 percent PCE sentences match the 2022 and 2023 inflation cells. The row label is "Inflation, % change." The sentence says "PCE price index." The 2.6 percent in the PCE sentence is the prior 2023 forecast. The 2.6 percent in the GDP sentence is the third-quarter rate. The table caption's November 23 is not the creation date. Scoring either 0.0 percent is D109. The 5.6 percent and the prior 2.6 percent are what this page says the May publication printed for the PCE price index. They are not a May GDP cell. The May file was not opened. A rate from it is D110.
+
+The May outlook and the May tables later opened as [[pwc-hospitality-directions-2022-05-outlook]] and [[pwc-hospitality-directions-2022-05]]. Their 2022 and 2023 inflation cells are 5.4 and 2.5. The November outlook tables opened as [[pwc-hospitality-directions-2022-11]]. Their inflation cells are 6.3 and 3.4. Reading 5.6 and 2.6 as the opened May cells is D112.
+
+On 1 December 2026 the Internet Archive capture of 28 November 2022 of the publisher PDF opened: <https://web.archive.org/web/20221128170403id_/https://www.pwc.com/us/en/industries/consumer-markets/assets/pwc-hospitality-directions-november-2022.pdf>. The live URL still returned 403. The creation date and the modification date match the dates above. The Q4/Q4 row is the same eleven cells, ending 0.0 and 0.0. The PCE sentence still says the forecast increased from 5.6 percent to 6.3 percent and from 2.6 percent to 3.4 percent. The file bytes were not compared.
+
+The closing page says the content is proprietary and for general purposes. No external sponsor of the forecast is named. PwC’s National Economics & Statistics group "carries out the statistical analysis and forecast modeling."
