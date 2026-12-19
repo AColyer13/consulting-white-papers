@@ -19,13 +19,20 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     steps:
       - uses: actions/checkout@v5
+      - name: Build and validate
+        run: node scripts/build.js
       - uses: actions/configure-pages@v5
         with:
           enablement: true
-      - name: Build and validate
-        run: node scripts/build.js
+        # Pull request tokens cannot create a Pages site. Keep enablement on
+        # main and workflow_dispatch, and do not fail PR validation for that.
+        continue-on-error: ${{ github.event_name == 'pull_request' }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
@@ -34,6 +41,10 @@ jobs:
     if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
