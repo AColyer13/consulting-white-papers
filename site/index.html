@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Consulting White Papers</title>
+    <meta
+      name="description"
+      content="A public reading room for consulting and research-firm white papers: flagship reports, claim gates, and forecast track records."
+    />
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <button class="skip" type="button" id="skip-main">Skip to content</button>
+    <header class="masthead">
+      <div class="masthead-inner">
+        <a class="brand" href="#/">
+          <span class="brand-kicker">Market-research trends</span>
+          <span class="brand-title">Consulting White Papers</span>
+        </a>
+        <form class="search" id="search-form" role="search">
+          <label class="sr-only" for="search-input">Search the wiki</label>
+          <input
+            id="search-input"
+            type="search"
+            placeholder="Search papers, firms, claims…"
+            autocomplete="off"
+            spellcheck="false"
+          />
+        </form>
+        <button class="nav-toggle" id="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          Menu
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#/" data-nav="home">Overview</a>
+          <a href="#/papers" data-nav="papers">Papers</a>
+          <a href="#/firms" data-nav="firms">Firms</a>
+          <a href="#/syntheses" data-nav="syntheses">Syntheses</a>
+          <a href="#/methods" data-nav="methods">Methods</a>
+          <a href="#/brief" data-nav="brief">Brief</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1"></main>
+    <footer class="site-footer">
+      <p>
+        Compiled from the research wiki. Evidence stays with the opened publisher page.
+        Internal lab notes and the wiki log are not published here.
+      </p>
+    </footer>
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
+  </body>
+</html>

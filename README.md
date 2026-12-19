@@ -1,30 +1,27 @@
-# Consulting White Papers: Market-Research Trends
+# Consulting White Papers
 
-This repository compares the public flagship reports of major consulting and technology-research firms. The questions are where their market-trend claims agree, where they diverge, and how earlier numeric forecasts compare with later measured outcomes.
+A public reading room for the research wiki on consulting and research-firm white papers. The site compares flagship reports, claim gates, and forecast track records from the notes in `research/`.
 
-The Next.js app is a skeleton. The research lives in `research/` and is not part of the app.
+The published pages are a zero-dependency static site. The build script uses only Node.js built-in modules.
 
-## Run the app
-
-Install dependencies and start the dev server:
+## Build locally
 
 ```bash
-npm install
-npx next dev --hostname 0.0.0.0 --port 4317
+node scripts/build.js
 ```
 
-Production build:
+That command parses the wiki, writes an allowlisted `_site/` directory, and fails if entries are empty, internal links break, or internal lab and log files leak into the output.
 
-```bash
-npm run build
-```
+Open `_site/index.html` through any static file server. Hash routes such as `#/p/claim-gates` work on GitHub Pages.
 
-Open `http://127.0.0.1:4317`.
+## Live site
 
-## Research
+https://acolyer13.github.io/consulting-white-papers/
+
+## Research notes
 
 Start with `research/research-brief.md` and the catalog at `research/wiki/index.md`. Evidence rules are in `research/AGENTS.md`.
 
-`research/raw/` is where a human deposits primary sources. It is empty. `research/program.md` is `DRAFT` / `BLOCKED`. `research/lab/prepare.py` and `research/lab/train.py` are unconfigured and must not be run.
+`research/raw/` is where a human deposits primary sources. `research/program.md` is `DRAFT` / `BLOCKED`. Do not edit `research/program.md`, `research/raw/`, `research/lab/prepare.py`, or the provenance files `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md`.
 
-Do not edit `research/program.md`, `research/raw/`, `research/lab/prepare.py`, or the provenance files `research/research-brief.md`, `research/findings.tsv`, and `research/findings-log.md`.
+The wiki log, lab scripts, and agent instruction files stay out of the published site.
