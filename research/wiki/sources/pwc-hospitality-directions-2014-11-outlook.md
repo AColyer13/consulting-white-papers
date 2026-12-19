@@ -1,0 +1,27 @@
+# PwC Hospitality Directions US, updated lodging outlook, November 2014
+
+Wiki status: KEEP for the Q4/Q4 row and the cover callouts below. The 2014 cell of 2.2 percent and the 2015 cell of 2.8 percent are not scored. See K218, K219, and D136 in [[claim-gates]].
+
+The live PDF returned 403 on 11 December 2026. The Internet Archive CDX row lists a 200 on 3 December 2015 at 12:02:17, length 110,011. The opened `id_` download is 142,828 bytes, SHA-256 `98d706a5816496598f801f3cd179b480f8e3b6e94e01df7fdc30c57104baa595`. The capture is <https://web.archive.org/web/20151203120217id_/http://www.pwc.com/us/en/asset-management/hospitality-leisure/publications/assets/pwc-hospitality-directions-lodging-outlook-november-2014.pdf>.
+
+Publisher URL: <https://www.pwc.com/us/en/asset-management/hospitality-leisure/publications/assets/pwc-hospitality-directions-lodging-outlook-november-2014.pdf>
+
+A CDX query for `pwc-hospitality-directions-us-november-2014.pdf` returned no rows. The file that opened uses the lodging-outlook filename above.
+
+The cover prints "Hospitality Directions US", "Our updated lodging outlook", and "November 2014". The PDF metadata has no title. The creator is Adobe InDesign CS6 (Windows). The creation date is `D:20141111151414-05'00'`. The modification date is `D:20141111151415-05'00'`. The file is 4 pages. It is not in `raw/`.
+
+Page 1 says industry-wide occupancy levels are expected to reach 64.9 percent, the highest since 1984. It says a solid 8.2 percent RevPAR increase in 2014, and that supply growth is expected to accelerate to 1.4 percent in 2015 and remain below the long-term average annual increase of 1.9 percent. Airline load factors are approximately 85 percent. Hotels under construction increased approximately 40 percent in the third quarter. The 2014 callout is RevPAR growth of 8.2 percent. The 2015 callout is supply growth at 1.4 percent, gaining momentum as it heads towards the long-term average of 1.9 percent. A separate callout says RevPAR increasing 7.4 percent, with over 80 percent coming from room rate. The 1.4 percent sits under supply growth. It is not labeled GDP.
+
+Page 2 says the Hospitality Directions Outlook Tables are available online. It prints no URL. Figure 1 is RevPAR growth for 2014 and 2015. The US marks on that figure are 8.2 percent and 7.4 percent. Figure 2 marks a 27-year average of $62.58 and labels 2014Q3. The source line says the forecast was released October 2014.
+
+Page 3: Macroeconomic Advisers says GDP rose at an annualized pace of 4.6 percent in the second quarter, as it rebounded from a first-quarter decline. It says third-quarter GDP is expected to increase at a solid annualized pace of 3.3 percent. It then says GDP is expected to increase 2.2 percent in 2014, approximately two-tenths of a point higher than in the August forecast, and that 2015 growth is expected at an above-trend pace of 2.8 percent, approximately three-tenths of a point lower than in the August forecast. The August percents are not printed on this page. They are printed on [[pwc-hospitality-directions-2014-08-outlook]].
+
+Table caption: "Table 1: US outlook (released November 10, 2014)". Columns run from 2005 through 2015. "GDP, % change Q4/Q4": 3.0, 2.4, 1.9, -2.8, -0.2, 2.7, 1.7, 1.6, 3.1, 2.2, 2.8. Under 2014 and 2015 the cells are 2.2 and 2.8. There is no 2016 column and no annual-average GDP row. "Inflation, % change": 2.9, 2.7, 2.5, 3.1, -0.1, 1.7, 2.5, 1.8, 1.2, 1.4, 1.3. Under 2014 and 2015 the cells are 1.4 and 1.3. The 2.2 percent in the prose matches the 2014 Q4/Q4 cell. The 2.8 percent in the prose matches the 2015 Q4/Q4 cell. The 4.6 percent and the 3.3 percent have no cell on this table.
+
+Demand growth under 2014 and 2015 is 4.3 percent and 2.5 percent. Supply growth is 0.9 percent and 1.4 percent. Occupancy levels are 64.2 percent and 64.9 percent. Occupancy change is 3.4 percent and 1.1 percent. ADR change is 4.7 percent and 6.2 percent. RevPAR change is 8.2 percent and 7.4 percent. The 2015 cover tenth of 1.4 percent matches the supply row. The 8.2 percent and the 7.4 percent match the RevPAR row. The 2014 inflation cell is also 1.4 percent. Source under the macro table: "STR; Bureau of Economic Analysis; Macroeconomic Advisers, LLC (forecast released October 2014); MHC Construction Analysis System; PwC". Table 2's source line is "PwC, based on STR data". The forecast month on the source line is October 2014. It prints no day. The table caption says the outlook was released November 10, 2014. The creation date is 11 November 2014.
+
+The 2005 through 2013 Q4/Q4 cells match [[pwc-hospitality-directions-2015-01-outlook]]. On that later file the 2014 and 2015 cells are 2.7 and 3.0. This file prints 2.2 and 2.8. The later page says 3.0 percent is approximately two-tenths of a point higher than the November forecast and does not print the November tenth. Two-tenths above 2.8 is 3.0. The later annual-average cell for 2015 is 3.3.
+
+Page 4: "Growth rates are percentage change in annual averages, except GDP growth, which is expressed on a fourth-quarter-over-fourth-quarter basis." The personal consumption expenditure price index is used to measure inflation. Treating November 10, 2014 as the file date is D136. The cover prints November 2014. The creation date is 11 November 2014.
+
+The closing page says the content is proprietary and for general information purposes only. No external sponsor of the forecast is named. The page does not name PwC’s National Economics & Statistics group. The copyright line is 2014.

@@ -1,0 +1,19 @@
+# PwC Hospitality Directions US, outlook tables, January 2016
+
+Wiki status: KEEP for the annual-average row, the Q4/Q4 row, and the quarterly GDP row below. The 2016 cells of 2.1 percent and 2.4 percent are not scored. See K206, K207, and D130 in [[claim-gates]].
+
+The live PDF returned 403 on 7 December 2026. The Internet Archive CDX row for this URL lists a 200 on 27 March 2016 at 13:23:48, length 388,923. The opened `id_` download is 531,311 bytes, SHA-256 `b4f1b6da258d7a0d099d2bae4fb4a299e5023c193f64367a02ee8acd0e961a23`. The capture is <https://web.archive.org/web/20160327132348id_/http://www.pwc.com/us/en/asset-management/hospitality-leisure/publications/assets/pwc-hospitality-directions-us-jan-2016-outlook-tables.pdf>.
+
+Publisher URL: <https://www.pwc.com/us/en/asset-management/hospitality-leisure/publications/assets/pwc-hospitality-directions-us-jan-2016-outlook-tables.pdf>
+
+The first page prints "January 25, 2016 | A supplement to Hospitality Directions US" and "Hospitality Directions US Outlook tables". The PDF metadata title is empty. The creation date is `D:20160122104238-05'00'`. The modification date is the same. The file is 9 pages. It is not in `raw/`.
+
+Page 3, table caption "Table 1: US lodging outlook, January 25, 2016". Columns run from 2003 through 2016. "Real GDP, change from prior year (annual average)": 2.8, 3.8, 3.3, 2.7, 1.8, -0.3, -2.8, 2.5, 1.6, 2.2, 1.5, 2.4, 2.4, 2.1. Under 2015 and 2016 the cells are 2.4 and 2.1. "Real GDP, change from prior year (fourth quarter over fourth quarter)": 4.4, 3.1, 3.0, 2.4, 1.9, -2.8, -0.2, 2.7, 1.7, 1.3, 2.5, 2.5, 1.7, 2.4. Under 2015 and 2016 the cells are 1.7 and 2.4. Inflation: 2.0, 2.4, 2.9, 2.7, 2.5, 3.1, -0.1, 1.7, 2.5, 1.9, 1.4, 1.4, 0.3, 1.2. Unemployment: 6.0, 5.5, 5.1, 4.6, 4.6, 5.8, 9.3, 9.6, 9.0, 8.1, 7.4, 6.2, 5.3, 4.8. Under 2015 and 2016 the unemployment cells are 5.3 and 4.8. The note says inflation is the percentage change in the average personal consumption expenditure price index.
+
+The 2006 through 2016 Q4/Q4 cells match [[pwc-hospitality-directions-2016-01-outlook]]. That outlook prints no annual-average GDP row. Its prose says an annualized pace of approximately 2.4 percent in 2016. This file prints 2.1 on the annual-average row for 2016 and 2.4 on the Q4/Q4 row. Real RevPAR change from the prior year, on a 2014 base, is 18.3 percent in 2015 and 4.3 percent in 2016. The nominal RevPAR change for 2015 is 6.3 percent. The 18.3 percent is not a GDP cell.
+
+Page 4, "Table 2: US lodging outlook, quarterly". The row "GDP (annualized growth)", 2014 Q1 through 2016 Q4: -0.9, 4.6, 4.3, 2.1, 0.6, 3.9, 2.0, 0.5, 2.7, 2.4, 2.4, 2.2. The 2015 Q4 cell is 0.5. The 2016 Q2 and 2016 Q3 cells are 2.4. The 2016 Q4 cell is 2.2. Inflation on that table is "change from prior year" and ends at 1.6 percent in 2016 Q4. The note on this page omits the word "average". Source under both economy tables: "STR; Bureau of Economic Analysis; Bureau of Labor Statistics; Macroeconomic Advisers, LLC (forecast released January 11, 2016); MHC Construction Analysis System; PwC".
+
+Page 5, Table 3, US total, matches the outlook's Table 2: demand 2.9 and 2.1, supply 1.1 and 1.9, occupancy 1.7 and 0.2, ADR 4.4 and 5.2, RevPAR 6.3 and 5.5. The source line is "STR; PwC".
+
+Page 9: "Growth rates are percentage change in annual averages, except GDP growth, which is expressed on a fourth-quarter-over-fourth-quarter basis." That sentence does not remove the annual-average row on page 3. The closing text says the content is proprietary and for general information purposes only. No external sponsor of the forecast is named. The page does not name PwC’s National Economics & Statistics group. The copyright line is 2015. The header is January 2016. The creation date is 22 January 2016. Treating the copyright year as the edition year is D130.
