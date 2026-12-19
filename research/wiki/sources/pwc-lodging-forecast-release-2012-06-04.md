@@ -1,0 +1,17 @@
+# PwC US lodging forecast release, June 4, 2012
+
+Wiki status: KEEP for the GDP sentence and the lodging table below. The 2.5 percent is not scored. See K239, D148, and D149 in [[claim-gates]].
+
+Live page, opened 16 December 2026: <https://www.prnewswire.com/news-releases/continued-recovery-in-hotel-room-demand-supports-expected-gains-in-us-revenue-per-available-room-in-2012--2013-says-pwc-us-report-156965745.html>
+
+The download is 202,244 bytes, SHA-256 `749ed2e702ba562b4fcdca3dbf6f4806a2237215cf34f3922a160427858a27c8`. The header says "News provided by" PwC and prints "Jun 04, 2012, 09:00 ET". The dateline is "NEW YORK, June 4, 2012 /PRNewswire/". The file is not in `raw/`. It is not the Hospitality Directions PDF.
+
+The second paragraph says an updated macroeconomic forecast released in May from Macroeconomic Advisers, LLC, expects moderate economic growth in 2012, followed by acceleration in the second half of 2013. It then says Macroeconomic Advisers' outlook expects real gross domestic product ("GDP") to increase 2.5 percent in 2012, followed by an increase of 3.1 percent in 2013, measured on a fourth quarter over fourth quarter basis. The sentence does not print an annual-average rate. It does not print a second-half percent.
+
+The next paragraph says lodging demand in 2012 is expected to increase 2.5 percent, supply growth is 0.4 percent, and occupancy is expected to reach 61.3 percent. ADR is expected to increase by 4.3 percent in 2012 and 4.8 percent in 2013. The lead says US RevPAR is expected to increase by 6.5 percent in 2012 and 5.6 percent in 2013, building on an 8.2 percent increase in 2011. The 2.5 percent in the demand sentence is not the GDP sentence.
+
+The table has columns 2002 through 2013 and three rows: Occupancy, ADR Growth, and RevPAR Growth. There is no GDP row. Occupancy under 2004 and 2012 is 61.3 percent and 61.3 percent. Under 2013 it is 61.7 percent. ADR growth under 2004, 2012, and 2013 is 4.3 percent, 4.3 percent, and 4.8 percent. RevPAR growth under 2011, 2012, and 2013 is 8.2 percent, 6.5 percent, and 5.6 percent. The source line says "PwC and Smith Travel Research." It does not name the Bureau of Economic Analysis.
+
+The page says a full copy of PwC's US Lodging Forecast can be accessed at `http://www.pwc.com/us/en/asset-management/hospitality-leisure/publications/index.jhtml`. That index was not opened. The copyright line is 2012 PricewaterhouseCoopers LLP. The closing paragraph says the publication has been prepared for general guidance on matters of interest only and does not constitute professional advice. No external sponsor is named. The page does not name PwC's National Economics & Statistics group.
+
+[[pwc-hospitality-directions-2012-08]] prints a prior full-year cell of 2.5 percent and a prior 2013 cell of 3.1 percent, and it names the May 2012 forecast used in Hospitality Directions US June 2012. Its prior second-half cell is 2.7 percent. This release prints 2.5 and 3.1 and does not print 2.7. Ten exact filenames under the publications assets folder returned empty CDX rows on 16 December 2026: `pwc-hospitality-directions-q1-2012.pdf`, `directions-q1-2012.pdf`, `pwc-hospitality-directions-us-june-2012.pdf`, `pwc-hospitality-directions-june-2012.pdf`, `directions-q3-2011.pdf`, `pwc-hospitality-directions-q3-2011.pdf`, `pwc-hospitality-directions-us-november-2011.pdf`, `directions-q3-2012.pdf`, `pwc-hospitality-directions-q3-2012.pdf`, and `pwc-hospitality-directions-us-november-2012.pdf`. The June 2012 PDF was not opened. The November 2011 PDF was not opened.
